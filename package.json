@@ -63,7 +63,20 @@
   "author": "Dan Cox",
   "license": "MIT",
   "overrides": {
-    "js-yaml": "^5.2.0"
+    "js-yaml": "^5.2.0",
+    "test-exclude": {
+      "glob": "14.0.8",
+      "minimatch": "11.0.10"
+    },
+    "@jest/reporters": {
+      "glob": "14.0.8"
+    },
+    "jest-config": {
+      "glob": "14.0.8"
+    },
+    "jest-runtime": {
+      "glob": "14.0.8"
+    }
   },
   "devDependencies": {
     "@babel/core": "^8.0.1",
